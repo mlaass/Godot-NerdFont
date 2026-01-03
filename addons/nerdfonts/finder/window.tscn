@@ -1,14 +1,13 @@
-[gd_scene load_steps=6 format=3 uid="uid://0q4ihoflybxj"]
+[gd_scene load_steps=5 format=3 uid="uid://0q4ihoflybxj"]
 
-[ext_resource type="Script" path="res://addons/fontawesome/finder/window.gd" id="1_1j1fa"]
-[ext_resource type="Script" path="res://addons/fontawesome/finder/option.gd" id="2_04t0g"]
-[ext_resource type="FontFile" uid="uid://dfgeh5tagnxur" path="res://addons/fontawesome/fonts/fa-solid-900.woff2" id="3_1gnrw"]
-[ext_resource type="Script" path="res://addons/fontawesome/FontAwesome.gd" id="4_swgx5"]
-[ext_resource type="FontFile" uid="uid://dqv1ko2cfvlae" path="res://addons/fontawesome/fonts/fa-regular-400.woff2" id="5_ti0jh"]
+[ext_resource type="Script" path="res://addons/nerdfonts/finder/window.gd" id="1_1j1fa"]
+[ext_resource type="Script" path="res://addons/nerdfonts/finder/option.gd" id="2_04t0g"]
+[ext_resource type="FontFile" path="res://addons/nerdfonts/fonts/SymbolsNerdFont-Regular.ttf" id="3_font"]
+[ext_resource type="Script" path="res://addons/nerdfonts/NerdFont.gd" id="4_swgx5"]
 
 [node name="Finder" type="AcceptDialog"]
-title = "FontAwesome Icons"
-size = Vector2i(512, 512)
+title = "NerdFont Icons"
+size = Vector2i(600, 512)
 transient = false
 exclusive = false
 script = ExtResource("1_1j1fa")
@@ -48,9 +47,9 @@ layout_mode = 2
 size_flags_vertical = 3
 auto_translate = false
 localize_numeral_system = false
-theme_override_fonts/font = ExtResource("3_1gnrw")
+theme_override_fonts/font = ExtResource("3_font")
 theme_override_font_sizes/font_size = 32
-text = ""
+text = ""
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("4_swgx5")
@@ -74,18 +73,9 @@ clear_button_enabled = true
 caret_blink = true
 caret_blink_interval = 0.5
 
-[node name="Solid" type="CheckButton" parent="Box/Filters"]
+[node name="Category" type="OptionButton" parent="Box/Filters"]
 layout_mode = 2
-text = "Solid"
-
-[node name="Regular" type="CheckButton" parent="Box/Filters"]
-layout_mode = 2
-button_pressed = true
-text = "Regular"
-
-[node name="Brands" type="CheckButton" parent="Box/Filters"]
-layout_mode = 2
-text = "Brands"
+tooltip_text = "Select icon category"
 
 [node name="Scroll" type="ScrollContainer" parent="Box"]
 layout_mode = 2
@@ -109,16 +99,15 @@ layout_mode = 2
 size_flags_vertical = 0
 auto_translate = false
 localize_numeral_system = false
-theme_override_fonts/font = ExtResource("5_ti0jh")
+theme_override_fonts/font = ExtResource("3_font")
 theme_override_font_sizes/font_size = 24
-text = ""
+text = ""
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("4_swgx5")
 icon_size = 24
-icon_type = "regular"
+icon_type = "fa"
 icon_name = "circle-question"
-metadata/_edit_pinned_properties_ = [&"icon_name"]
 
 [node name="Label" type="Label" parent="Box/NoResults"]
 layout_mode = 2
@@ -128,14 +117,14 @@ text = "No Icons Found"
 [node name="Fetching" type="Panel" parent="."]
 offset_left = 8.0
 offset_top = 8.0
-offset_right = 504.0
+offset_right = 592.0
 offset_bottom = 463.0
 
 [node name="Box" type="VBoxContainer" parent="Fetching"]
 layout_mode = 0
 offset_left = 8.0
 offset_top = 8.0
-offset_right = 504.0
+offset_right = 584.0
 offset_bottom = 463.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -146,16 +135,15 @@ layout_mode = 2
 size_flags_vertical = 0
 auto_translate = false
 localize_numeral_system = false
-theme_override_fonts/font = ExtResource("5_ti0jh")
+theme_override_fonts/font = ExtResource("3_font")
 theme_override_font_sizes/font_size = 24
-text = ""
+text = ""
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("4_swgx5")
 icon_size = 24
-icon_type = "regular"
+icon_type = "fa"
 icon_name = "hourglass-half"
-metadata/_edit_pinned_properties_ = [&"icon_name"]
 
 [node name="Label" type="Label" parent="Fetching/Box"]
 layout_mode = 2
