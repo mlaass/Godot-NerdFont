@@ -18,3 +18,7 @@ mono_crash.*.json
 all.min.js
 nerd-font
 CLAUDE.md
+
+# Test project files
+project.godot
+test_scene.tscn

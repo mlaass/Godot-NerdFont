@@ -112,14 +112,11 @@
 
 					if (!byPrefix[prefix]) byPrefix[prefix] = {};
 
-					// Convert hex code to unicode escape
-					let code = glyph.code;
-					// Pad to at least 4 digits
-					while (code.length < 4) {
-						code = '0' + code;
-					}
+					// Convert hex code to actual character (handles codes > 4 digits)
+					const codePoint = parseInt(glyph.code, 16);
+					const char = String.fromCodePoint(codePoint);
 
-					byPrefix[prefix][iconName] = '\\u' + code;
+					byPrefix[prefix][iconName] = char;
 					totalGlyphs++;
 				}
 

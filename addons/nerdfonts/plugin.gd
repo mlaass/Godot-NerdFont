@@ -4,7 +4,7 @@ extends EditorPlugin
 var finder: Window
 
 func _enter_tree():
-	add_custom_type("NerdFont", "Label", preload("res://addons/nerdfonts/NerdFont.gd"), preload("res://addons/nerdfonts/icon.svg"))
+	add_custom_type("NerdFont", "Label", preload("res://addons/nerdfonts/NerdFont.gd"), null)
 
 	finder = preload("finder/window.tscn").instantiate()
 	finder.theme = get_editor_interface().get_base_control().theme
